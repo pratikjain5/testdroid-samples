@@ -15,7 +15,7 @@ public class CorrectAnswerActivity extends Activity {
 	protected void onCreate(Bundle savedInstanceState) {
 		super.onCreate(savedInstanceState);
 		mInflater = (LayoutInflater) this.getSystemService(Context.LAYOUT_INFLATER_SERVICE);		
-		
+		Log.d("CorrectAnswerActivity", "onCreate");
 		View view = mInflater.inflate(R.layout.correct, null);
 		setContentView(view);
 		
